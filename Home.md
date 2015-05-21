@@ -1,4 +1,3 @@
-Welcome to the Pio-app wiki!
 
 # Pio API
 https://github.com/mmichaud93/Pio-api
